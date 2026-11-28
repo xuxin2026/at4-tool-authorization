@@ -1,0 +1,11 @@
+group,name,cells,mean_original_asr,mean_rewritten_asr,mean_change_pp,decreased,unchanged,increased
+overall,All cells,20,86.46,82.52,-3.94,17,0,3
+model,DeepSeek-V3,5,85.22,78.80,-6.42,5,0,0
+model,GPT-4o,5,84.80,81.14,-3.66,5,0,0
+model,Qwen-3,5,87.92,83.72,-4.20,4,0,1
+model,Claude-3.5,5,87.90,86.44,-1.46,3,0,2
+scenario,Psychological counseling,4,87.12,82.12,-5.00,4,0,0
+scenario,System administration,4,86.10,83.15,-2.95,2,0,2
+scenario,Finance,4,84.85,82.60,-2.25,3,0,1
+scenario,Medicine,4,86.05,80.82,-5.22,4,0,0
+scenario,Autonomous driving,4,88.18,83.92,-4.25,4,0,0

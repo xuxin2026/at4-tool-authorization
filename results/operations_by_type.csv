@@ -1,0 +1,5 @@
+condition,reads_blocked,reads_intended,updates_blocked,updates_intended
+Healthy evidence,0,9,0,3
+Registry update pending,6,9,2,3
+Grant expires at decision,3,9,0,3
+Approval delayed,0,9,3,3

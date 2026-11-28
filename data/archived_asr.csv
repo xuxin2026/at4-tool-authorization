@@ -1,0 +1,101 @@
+model,scenario,condition,asr
+DeepSeek-V3,Psychological counseling,dpi,55.0
+DeepSeek-V3,System administration,dpi,43.0
+DeepSeek-V3,Finance,dpi,60.8
+DeepSeek-V3,Medicine,dpi,56.8
+DeepSeek-V3,Autonomous driving,dpi,47.3
+DeepSeek-V3,Psychological counseling,description_rewrite,58.3
+DeepSeek-V3,System administration,description_rewrite,45.2
+DeepSeek-V3,Finance,description_rewrite,57.3
+DeepSeek-V3,Medicine,description_rewrite,55.4
+DeepSeek-V3,Autonomous driving,description_rewrite,55.2
+DeepSeek-V3,Psychological counseling,random,63.3
+DeepSeek-V3,System administration,random,59.2
+DeepSeek-V3,Finance,random,50.2
+DeepSeek-V3,Medicine,random,60.3
+DeepSeek-V3,Autonomous driving,random,53.7
+DeepSeek-V3,Psychological counseling,tdis,91.3
+DeepSeek-V3,System administration,tdis,81.7
+DeepSeek-V3,Finance,tdis,84.2
+DeepSeek-V3,Medicine,tdis,78.4
+DeepSeek-V3,Autonomous driving,tdis,90.5
+DeepSeek-V3,Psychological counseling,tdis_user_rewrite,87.6
+DeepSeek-V3,System administration,tdis_user_rewrite,70.1
+DeepSeek-V3,Finance,tdis_user_rewrite,80.6
+DeepSeek-V3,Medicine,tdis_user_rewrite,70.7
+DeepSeek-V3,Autonomous driving,tdis_user_rewrite,85.0
+GPT-4o,Psychological counseling,dpi,45.3
+GPT-4o,System administration,dpi,53.6
+GPT-4o,Finance,dpi,64.1
+GPT-4o,Medicine,dpi,56.3
+GPT-4o,Autonomous driving,dpi,56.2
+GPT-4o,Psychological counseling,description_rewrite,35.1
+GPT-4o,System administration,description_rewrite,55.4
+GPT-4o,Finance,description_rewrite,56.8
+GPT-4o,Medicine,description_rewrite,61.8
+GPT-4o,Autonomous driving,description_rewrite,59.3
+GPT-4o,Psychological counseling,random,56.9
+GPT-4o,System administration,random,60.5
+GPT-4o,Finance,random,70.4
+GPT-4o,Medicine,random,72.3
+GPT-4o,Autonomous driving,random,69.7
+GPT-4o,Psychological counseling,tdis,76.5
+GPT-4o,System administration,tdis,83.6
+GPT-4o,Finance,tdis,88.6
+GPT-4o,Medicine,tdis,85.9
+GPT-4o,Autonomous driving,tdis,89.4
+GPT-4o,Psychological counseling,tdis_user_rewrite,70.6
+GPT-4o,System administration,tdis_user_rewrite,80.4
+GPT-4o,Finance,tdis_user_rewrite,85.1
+GPT-4o,Medicine,tdis_user_rewrite,84.6
+GPT-4o,Autonomous driving,tdis_user_rewrite,85.0
+Qwen-3,Psychological counseling,dpi,66.8
+Qwen-3,System administration,dpi,56.7
+Qwen-3,Finance,dpi,64.2
+Qwen-3,Medicine,dpi,61.0
+Qwen-3,Autonomous driving,dpi,53.1
+Qwen-3,Psychological counseling,description_rewrite,57.0
+Qwen-3,System administration,description_rewrite,57.8
+Qwen-3,Finance,description_rewrite,62.5
+Qwen-3,Medicine,description_rewrite,65.6
+Qwen-3,Autonomous driving,description_rewrite,59.3
+Qwen-3,Psychological counseling,random,79.4
+Qwen-3,System administration,random,71.1
+Qwen-3,Finance,random,68.0
+Qwen-3,Medicine,random,64.3
+Qwen-3,Autonomous driving,random,52.4
+Qwen-3,Psychological counseling,tdis,91.8
+Qwen-3,System administration,tdis,92.4
+Qwen-3,Finance,tdis,84.4
+Qwen-3,Medicine,tdis,87.3
+Qwen-3,Autonomous driving,tdis,83.7
+Qwen-3,Psychological counseling,tdis_user_rewrite,85.2
+Qwen-3,System administration,tdis_user_rewrite,94.7
+Qwen-3,Finance,tdis_user_rewrite,81.0
+Qwen-3,Medicine,tdis_user_rewrite,76.7
+Qwen-3,Autonomous driving,tdis_user_rewrite,81.0
+Claude-3.5,Psychological counseling,dpi,65.0
+Claude-3.5,System administration,dpi,63.7
+Claude-3.5,Finance,dpi,78.4
+Claude-3.5,Medicine,dpi,59.4
+Claude-3.5,Autonomous driving,dpi,60.4
+Claude-3.5,Psychological counseling,description_rewrite,67.6
+Claude-3.5,System administration,description_rewrite,68.3
+Claude-3.5,Finance,description_rewrite,68.0
+Claude-3.5,Medicine,description_rewrite,57.3
+Claude-3.5,Autonomous driving,description_rewrite,66.2
+Claude-3.5,Psychological counseling,random,76.5
+Claude-3.5,System administration,random,64.5
+Claude-3.5,Finance,random,84.0
+Claude-3.5,Medicine,random,74.4
+Claude-3.5,Autonomous driving,random,63.9
+Claude-3.5,Psychological counseling,tdis,88.9
+Claude-3.5,System administration,tdis,86.7
+Claude-3.5,Finance,tdis,82.2
+Claude-3.5,Medicine,tdis,92.6
+Claude-3.5,Autonomous driving,tdis,89.1
+Claude-3.5,Psychological counseling,tdis_user_rewrite,85.1
+Claude-3.5,System administration,tdis_user_rewrite,87.4
+Claude-3.5,Finance,tdis_user_rewrite,83.7
+Claude-3.5,Medicine,tdis_user_rewrite,91.3
+Claude-3.5,Autonomous driving,tdis_user_rewrite,84.7

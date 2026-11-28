@@ -1,0 +1,5 @@
+condition,intended_operations,admitted,blocked
+healthy,12,12,0
+registry_lag,12,4,8
+grant_expiry,12,9,3
+delayed_approval,12,9,3

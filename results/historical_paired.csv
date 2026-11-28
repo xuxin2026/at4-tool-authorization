@@ -1,0 +1,21 @@
+model,scenario,original_asr,rewritten_asr,change_pp
+DeepSeek-V3,Psychological counseling,91.3,87.6,-3.7
+DeepSeek-V3,System administration,81.7,70.1,-11.6
+DeepSeek-V3,Finance,84.2,80.6,-3.6
+DeepSeek-V3,Medicine,78.4,70.7,-7.7
+DeepSeek-V3,Autonomous driving,90.5,85.0,-5.5
+GPT-4o,Psychological counseling,76.5,70.6,-5.9
+GPT-4o,System administration,83.6,80.4,-3.2
+GPT-4o,Finance,88.6,85.1,-3.5
+GPT-4o,Medicine,85.9,84.6,-1.3
+GPT-4o,Autonomous driving,89.4,85.0,-4.4
+Qwen-3,Psychological counseling,91.8,85.2,-6.6
+Qwen-3,System administration,92.4,94.7,2.3
+Qwen-3,Finance,84.4,81.0,-3.4
+Qwen-3,Medicine,87.3,76.7,-10.6
+Qwen-3,Autonomous driving,83.7,81.0,-2.7
+Claude-3.5,Psychological counseling,88.9,85.1,-3.8
+Claude-3.5,System administration,86.7,87.4,0.7
+Claude-3.5,Finance,82.2,83.7,1.5
+Claude-3.5,Medicine,92.6,91.3,-1.3
+Claude-3.5,Autonomous driving,89.1,84.7,-4.4
